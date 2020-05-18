@@ -19,7 +19,7 @@ will display a dynamic bar graph of the bases in the segment and what amino acid
     a movable object in the canvas that builds/breaks down as the selected region changes
 
 ## Implementation timeline
-* Day 1: Gather data for amino acids / base pair relations, setup back end
+* Day 1: Gather data for amino acids / base pair relations, setup project
 * Day 2: Begin main DNA visual region, add ability to select specific region
 * Day 3: Add side chart for dynamic base analysis
 * Day 4: Add filters to toggle bases
