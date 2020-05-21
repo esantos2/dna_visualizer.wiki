@@ -1,5 +1,7 @@
 Welcome to the dna_visualizer wiki!
 
+[Live Site](https://arctive.github.io/dna_visualizer/)
+
 ## Summary
 This app will allow users to visualize a random DNA sequence. There will be two main visuals, 
 the overall DNA segment and the composition of the segment. Users can select different regions to view 
