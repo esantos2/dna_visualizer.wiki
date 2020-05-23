@@ -11,6 +11,8 @@ will display a dynamic bar graph of the bases in the segment and what amino acid
 ## Technologies
 - JavaScript for main logic
 - CSS and JS canvas for main visual interactions
+- D3.js for dynamic bar charts
+- Three.js for 3D modelling
 
 ## MVP list
 1. Users can generate a random DNA sequence
